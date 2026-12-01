@@ -1,0 +1,514 @@
+{
+  "items": [
+    {
+      "file": "58859612-2ba3-9e6a-37e8-fdc72fa5e7fa.jpg",
+      "name": "Black Chino Trousers",
+      "category": "Trousers",
+      "color": "Black",
+      "summary": "Black chinos with a flat front, slant pockets, and a single button close.",
+      "details": ["flat front", "slant side pockets", "button closure"],
+      "tags": ["black", "chinos", "tailored"],
+      "kind": "trousers"
+    },
+    {
+      "file": "IMG_2472.JPG",
+      "name": "Sand Badge Crewneck",
+      "category": "Sweatshirts",
+      "color": "Sand",
+      "summary": "Sand crewneck sweatshirt with a small chest badge, ribbed cuffs, and a ribbed hem.",
+      "details": ["ribbed cuffs", "ribbed hem", "small chest badge"],
+      "tags": ["sand", "crewneck", "casual"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2473.JPG",
+      "name": "Black Badge Crewneck",
+      "category": "Sweatshirts",
+      "color": "Black",
+      "summary": "Black crewneck sweatshirt with a small light chest badge and ribbed trims.",
+      "details": ["ribbed cuffs", "ribbed hem", "small chest badge"],
+      "tags": ["black", "crewneck", "casual"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2475.JPG",
+      "name": "Charcoal Badge Crewneck",
+      "category": "Sweatshirts",
+      "color": "Charcoal",
+      "summary": "Charcoal crewneck sweatshirt with a small chest badge and ribbed cuffs and hem.",
+      "details": ["ribbed cuffs", "ribbed hem", "small chest badge"],
+      "tags": ["charcoal", "crewneck", "casual"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2476.JPG",
+      "name": "Ivory Fine Turtleneck",
+      "category": "Knitwear",
+      "color": "Ivory",
+      "summary": "Ivory turtleneck in a fine, even knit with ribbed collar, cuffs, and hem.",
+      "details": ["fine knit", "ribbed turtleneck collar", "ribbed cuffs and hem"],
+      "tags": ["ivory", "turtleneck", "knit"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2477.JPG",
+      "name": "Black Fine Turtleneck",
+      "category": "Knitwear",
+      "color": "Black",
+      "summary": "Black turtleneck in a smooth fine knit with ribbed collar, cuffs, and hem.",
+      "details": ["fine knit", "ribbed turtleneck collar", "ribbed cuffs and hem"],
+      "tags": ["black", "turtleneck", "knit"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2479.JPG",
+      "name": "Cream Panel Turtleneck",
+      "category": "Knitwear",
+      "color": "Cream",
+      "summary": "Cream turtleneck with textured panels across the shoulders and down the sides.",
+      "details": ["textured shoulder panels", "side knit panels", "ribbed collar, cuffs, and hem"],
+      "tags": ["cream", "turtleneck", "textured"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2481.JPG",
+      "name": "Navy Panel Turtleneck",
+      "category": "Knitwear",
+      "color": "Navy",
+      "summary": "Navy turtleneck with textured shoulder panels and a small button at the collar.",
+      "details": ["textured shoulder panels", "side knit panels", "collar button", "ribbed cuffs and hem"],
+      "tags": ["navy", "turtleneck", "textured"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2482.JPG",
+      "name": "Grey Panel Turtleneck",
+      "category": "Knitwear",
+      "color": "Grey",
+      "summary": "Grey turtleneck with textured panels on the shoulders and along the sides.",
+      "details": ["textured shoulder panels", "side knit panels", "ribbed collar, cuffs, and hem"],
+      "tags": ["grey", "turtleneck", "textured"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2484.JPG",
+      "name": "Wine Panel Turtleneck",
+      "category": "Knitwear",
+      "color": "Wine",
+      "summary": "Wine turtleneck with textured shoulder panels and a ribbed collar, cuffs, and hem.",
+      "details": ["textured shoulder panels", "side knit panels", "ribbed collar, cuffs, and hem"],
+      "tags": ["wine", "turtleneck", "textured"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2485.JPG",
+      "name": "Ivory Textured Crewneck",
+      "category": "Knitwear",
+      "color": "Ivory",
+      "summary": "Ivory crewneck sweater covered in a fine all-over textured knit.",
+      "details": ["all-over textured knit", "ribbed neck", "ribbed cuffs and hem"],
+      "tags": ["ivory", "crewneck", "textured"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2486.JPG",
+      "name": "Taupe Textured Crewneck",
+      "category": "Knitwear",
+      "color": "Taupe",
+      "summary": "Taupe crewneck sweater in the same fine all-over textured knit.",
+      "details": ["all-over textured knit", "ribbed neck", "ribbed cuffs and hem"],
+      "tags": ["taupe", "crewneck", "textured"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2488.JPG",
+      "name": "Ivory Weave Crewneck",
+      "category": "Knitwear",
+      "color": "Ivory",
+      "summary": "Ivory crewneck sweater in a tight basket weave, with a Dynamic label at the neck.",
+      "details": ["basketweave knit", "ribbed neck, cuffs, and hem", "Dynamic neck label"],
+      "tags": ["ivory", "crewneck", "weave"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2489.JPG",
+      "name": "Navy Cable Quarter-Zip",
+      "category": "Knitwear",
+      "color": "Navy",
+      "summary": "Navy quarter-zip sweater with vertical cable columns and a ribbed stand collar.",
+      "details": ["cable knit", "quarter-length zip", "ribbed collar, cuffs, and hem"],
+      "tags": ["navy", "cable", "quarter-zip"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2490.JPG",
+      "name": "Camel Cable Quarter-Zip",
+      "category": "Knitwear",
+      "color": "Camel",
+      "summary": "Camel quarter-zip sweater with vertical cables and a ribbed collar, cuffs, and hem.",
+      "details": ["cable knit", "quarter-length zip", "ribbed collar, cuffs, and hem"],
+      "tags": ["camel", "cable", "quarter-zip"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2491.JPG",
+      "name": "Sand Long-Sleeve Polo",
+      "category": "Polos",
+      "color": "Sand",
+      "summary": "Sand long-sleeve polo with a three-button placket and a Timberland tree on the chest.",
+      "details": ["three-button placket", "long sleeves", "Timberland tree emblem", "Earthkeepers inner label"],
+      "tags": ["sand", "polo", "long-sleeve"],
+      "kind": "polo"
+    },
+    {
+      "file": "IMG_2492.JPG",
+      "name": "White Long-Sleeve Polo",
+      "category": "Polos",
+      "color": "White",
+      "summary": "White long-sleeve polo with a tone-on-tone Timberland tree and an orange inner collar.",
+      "details": ["three-button placket", "long sleeves", "Timberland tree emblem", "orange inner collar"],
+      "tags": ["white", "polo", "long-sleeve"],
+      "kind": "polo"
+    },
+    {
+      "file": "IMG_2494.JPG",
+      "name": "Stone Pocket Tee",
+      "category": "Shirts",
+      "color": "Stone",
+      "summary": "Stone long-sleeve tee with a single chest pocket and a deep point neck label.",
+      "details": ["chest patch pocket", "long sleeves", "deep point neck label"],
+      "tags": ["stone", "pocket", "long-sleeve"],
+      "kind": "shirt"
+    },
+    {
+      "file": "IMG_2495.JPG",
+      "name": "Sage Pocket Tee",
+      "category": "Shirts",
+      "color": "Sage",
+      "summary": "Sage long-sleeve tee with a stitched chest pocket and a deep point neck label.",
+      "details": ["chest patch pocket", "long sleeves", "deep point neck label"],
+      "tags": ["sage", "pocket", "long-sleeve"],
+      "kind": "shirt"
+    },
+    {
+      "file": "IMG_2496.JPG",
+      "name": "Sand Pocket Tee",
+      "category": "Shirts",
+      "color": "Sand",
+      "summary": "Sand long-sleeve tee with a chest pocket and a deep point label at the neck.",
+      "details": ["chest patch pocket", "long sleeves", "deep point neck label"],
+      "tags": ["sand", "pocket", "long-sleeve"],
+      "kind": "shirt"
+    },
+    {
+      "file": "IMG_2498.JPG",
+      "name": "Cream Shearling Bomber",
+      "category": "Outerwear",
+      "color": "Cream",
+      "summary": "Cream bomber with a shearling collar and cuffs, a quilted front, and a We Love Zago label.",
+      "details": ["shearling collar and cuffs", "quilted front panels", "zip closure", "We Love Zago inner label"],
+      "tags": ["cream", "bomber", "shearling"],
+      "kind": "jacket"
+    },
+    {
+      "file": "IMG_2499.JPG",
+      "name": "Olive Quilted Jacket",
+      "category": "Outerwear",
+      "color": "Olive",
+      "summary": "Olive quilted jacket with a corduroy collar, snap front, and two flap pockets.",
+      "details": ["diamond quilt", "corduroy collar", "snap front", "flap pockets"],
+      "tags": ["olive", "quilted", "jacket"],
+      "kind": "jacket"
+    },
+    {
+      "file": "IMG_2500.JPG",
+      "name": "Charcoal Quilted Jacket",
+      "category": "Outerwear",
+      "color": "Charcoal",
+      "summary": "Charcoal diamond-quilted jacket with a stand collar, snap front, and a zip chest pocket.",
+      "details": ["diamond quilt", "stand collar", "snap front", "zip chest pocket"],
+      "tags": ["charcoal", "quilted", "jacket"],
+      "kind": "jacket"
+    },
+    {
+      "file": "IMG_2501.JPG",
+      "name": "Black Hybrid Bomber",
+      "category": "Outerwear",
+      "color": "Black",
+      "summary": "Black bomber with a quilted body, knit sleeves, and a round emblem on the left sleeve.",
+      "details": ["quilted body", "knit sleeves", "ribbed collar, cuffs, and hem", "sleeve emblem"],
+      "tags": ["black", "bomber", "quilted"],
+      "kind": "jacket"
+    },
+    {
+      "file": "IMG_2502.JPG",
+      "name": "Ivory Label Crewneck",
+      "category": "Sweatshirts",
+      "color": "Ivory",
+      "summary": "Ivory crewneck sweatshirt with a small ticket-style graphic on the left chest.",
+      "details": ["small chest graphic", "ribbed cuffs", "ribbed hem"],
+      "tags": ["ivory", "crewneck", "graphic"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2503.JPG",
+      "name": "Black Label Crewneck",
+      "category": "Sweatshirts",
+      "color": "Black",
+      "summary": "Black crewneck sweatshirt with a small ticket-style graphic on the left chest.",
+      "details": ["small chest graphic", "ribbed cuffs", "ribbed hem"],
+      "tags": ["black", "crewneck", "graphic"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2504.JPG",
+      "name": "Camel Fur-Trim Parka",
+      "category": "Outerwear",
+      "color": "Camel",
+      "summary": "Camel parka with a fur-trimmed hood, a snap front, and large cargo pockets.",
+      "details": ["fur-trimmed hood", "snap front", "cargo pockets"],
+      "tags": ["camel", "parka", "hooded"],
+      "kind": "parka"
+    },
+    {
+      "file": "IMG_2506.JPG",
+      "name": "Ivory Side-Slit Tee",
+      "category": "Shirts",
+      "color": "Ivory",
+      "summary": "Ivory long-sleeve crew with short side slits and a Dynamic label at the neck.",
+      "details": ["side hem slits", "long sleeves", "Dynamic neck label"],
+      "tags": ["ivory", "long-sleeve", "crew"],
+      "kind": "shirt"
+    },
+    {
+      "file": "IMG_2507.jpg",
+      "name": "Black Side-Slit Tee",
+      "category": "Shirts",
+      "color": "Black",
+      "summary": "Black long-sleeve crew with short side slits at the hem.",
+      "details": ["side hem slits", "long sleeves", "crew neck"],
+      "tags": ["black", "long-sleeve", "crew"],
+      "kind": "shirt"
+    },
+    {
+      "file": "IMG_2508.JPG",
+      "name": "Rust Diamond Crewneck",
+      "category": "Knitwear",
+      "color": "Rust",
+      "summary": "Rust crewneck with a diamond knit across the body, plain sleeves, and a small chest badge.",
+      "details": ["diamond knit body", "raglan sleeves", "small chest badge", "hem tab"],
+      "tags": ["rust", "crewneck", "diamond"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2519.JPG",
+      "name": "Ivory Diamond Mock Neck",
+      "category": "Knitwear",
+      "color": "Ivory",
+      "summary": "Ivory mock-neck sweater with a diagonal diamond knit and a Dynamic label inside the collar.",
+      "details": ["diamond knit", "mock neck", "ribbed cuffs and hem", "Dynamic neck label"],
+      "tags": ["ivory", "mock-neck", "diamond"],
+      "kind": "sweater"
+    },
+    {
+      "file": "IMG_2520.JPG",
+      "name": "Lilac Print Tee",
+      "category": "Shirts",
+      "color": "Lilac",
+      "summary": "Lilac long-sleeve tee with a white County of Milan chest print and a deep point neck label.",
+      "details": ["County of Milan chest print", "long sleeves", "deep point neck label"],
+      "tags": ["lilac", "graphic", "long-sleeve"],
+      "kind": "shirt"
+    },
+    {
+      "file": "IMG_2521.JPG",
+      "name": "Black Floral-Pocket Tee",
+      "category": "Shirts",
+      "color": "Black",
+      "summary": "Black waffle long-sleeve tee with a floral knit chest pocket and Dynamic labels at the neck and hem.",
+      "details": ["waffle knit", "floral knit chest pocket", "side hem slits", "Dynamic neck label"],
+      "tags": ["black", "waffle", "pocket"],
+      "kind": "shirt"
+    },
+    {
+      "file": "IMG_2522.JPG",
+      "name": "Olive Flame Crewneck",
+      "category": "Sweatshirts",
+      "color": "Olive",
+      "summary": "Olive crewneck sweatshirt with a large flame graphic and block lettering across the chest.",
+      "details": ["large flame graphic", "block lettering", "red inner collar", "ribbed cuffs and hem"],
+      "tags": ["olive", "crewneck", "graphic"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2523.JPG",
+      "name": "Ivory Flame Crewneck",
+      "category": "Sweatshirts",
+      "color": "Ivory",
+      "summary": "Ivory crewneck sweatshirt with the same large flame graphic and block lettering on the chest.",
+      "details": ["large flame graphic", "block lettering", "red inner collar", "ribbed cuffs and hem"],
+      "tags": ["ivory", "crewneck", "graphic"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2524.JPG",
+      "name": "Olive Beach Crewneck",
+      "category": "Sweatshirts",
+      "color": "Olive",
+      "summary": "Olive crewneck sweatshirt with a small beach graphic on the chest and a red inner collar.",
+      "details": ["small chest graphic", "red inner collar", "ribbed cuffs and hem"],
+      "tags": ["olive", "crewneck", "graphic"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2525.JPG",
+      "name": "Olive Beach Crewneck",
+      "category": "Sweatshirts",
+      "color": "Olive",
+      "summary": "Back of an olive crewneck sweatshirt with a large stacked beach print across the body.",
+      "details": ["back view", "stacked beach lettering", "ribbed cuffs and hem"],
+      "tags": ["olive", "crewneck", "graphic"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2527.JPG",
+      "name": "Sage Letter Crewneck",
+      "category": "Sweatshirts",
+      "color": "Sage",
+      "summary": "Back of a sage crewneck sweatshirt with a large arched graphic around a varsity letter.",
+      "details": ["back view", "arched back graphic", "varsity letter", "ribbed cuffs and hem"],
+      "tags": ["sage", "crewneck", "graphic"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2528.JPG",
+      "name": "Sage Letter Crewneck",
+      "category": "Sweatshirts",
+      "color": "Sage",
+      "summary": "Sage crewneck sweatshirt with a small varsity-letter graphic on the chest.",
+      "details": ["varsity letter graphic", "ribbed cuffs", "ribbed hem"],
+      "tags": ["sage", "crewneck", "graphic"],
+      "kind": "sweatshirt"
+    },
+    {
+      "file": "IMG_2529.JPG",
+      "name": "White Waffle Henley",
+      "category": "Shirts",
+      "color": "White",
+      "summary": "White waffle henley with a band collar, a short button placket, and side slits.",
+      "details": ["waffle knit", "band collar", "button placket", "small chest emblem"],
+      "tags": ["white", "henley", "waffle"],
+      "kind": "henley"
+    },
+    {
+      "file": "IMG_2531.JPG",
+      "name": "Wine Waffle Henley",
+      "category": "Shirts",
+      "color": "Wine",
+      "summary": "Wine waffle henley with a band collar, four-button placket, and a small chest emblem.",
+      "details": ["waffle knit", "band collar", "button placket", "small chest emblem"],
+      "tags": ["wine", "henley", "waffle"],
+      "kind": "henley"
+    },
+    {
+      "file": "IMG_2532.JPG",
+      "name": "Camel Waffle Henley",
+      "category": "Shirts",
+      "color": "Camel",
+      "summary": "Camel waffle henley with a band collar, dark buttons, and a Massimo Dutti label inside.",
+      "details": ["waffle knit", "band collar", "button placket", "Massimo Dutti inner label"],
+      "tags": ["camel", "henley", "waffle"],
+      "kind": "henley"
+    },
+    {
+      "file": "IMG_2535.JPG",
+      "name": "Indigo Wash Jeans",
+      "category": "Trousers",
+      "color": "Indigo",
+      "summary": "Front of indigo-wash jeans with copper rivets and a five-pocket cut.",
+      "details": ["front view", "five-pocket cut", "copper rivets"],
+      "tags": ["indigo", "jeans", "five-pocket"],
+      "kind": "jeans"
+    },
+    {
+      "file": "IMG_2536.JPG",
+      "name": "Black Tab Jeans",
+      "category": "Trousers",
+      "color": "Black",
+      "summary": "Black five-pocket jeans with a Diesel tab on the coin pocket.",
+      "details": ["five-pocket cut", "Diesel coin-pocket tab", "button closure"],
+      "tags": ["black", "jeans", "five-pocket"],
+      "kind": "jeans"
+    },
+    {
+      "file": "IMG_2537.JPG",
+      "name": "Pale Blue Jeans",
+      "category": "Trousers",
+      "color": "Pale Blue",
+      "summary": "Front of pale blue jeans with a faded wash and a Diesel patch at the waistband.",
+      "details": ["front view", "faded light wash", "Diesel waistband patch", "five-pocket cut"],
+      "tags": ["pale-blue", "jeans", "faded"],
+      "kind": "jeans"
+    },
+    {
+      "file": "IMG_2538.JPG",
+      "name": "Pale Blue Jeans",
+      "category": "Trousers",
+      "color": "Pale Blue",
+      "summary": "Back of pale blue jeans with curved pocket stitching and a bright Diesel waistband patch.",
+      "details": ["back view", "curved pocket stitching", "Diesel waistband patch"],
+      "tags": ["pale-blue", "jeans", "faded"],
+      "kind": "jeans"
+    },
+    {
+      "file": "IMG_2539.JPG",
+      "name": "Button-Fly Blue Jeans",
+      "category": "Trousers",
+      "color": "Medium Blue",
+      "summary": "Medium-blue jeans with a button fly, hip whiskering, and a Diesel patch at the waist.",
+      "details": ["button fly", "whiskered wash", "Diesel waistband patch"],
+      "tags": ["blue", "jeans", "button-fly"],
+      "kind": "jeans"
+    },
+    {
+      "file": "IMG_2540.JPG",
+      "name": "Indigo Wash Jeans",
+      "category": "Trousers",
+      "color": "Indigo",
+      "summary": "Back of indigo-wash jeans with curved pocket stitching and a black waistband patch.",
+      "details": ["back view", "curved pocket stitching", "black waistband patch"],
+      "tags": ["indigo", "jeans", "five-pocket"],
+      "kind": "jeans"
+    },
+    {
+      "file": "IMG_2542.JPG",
+      "name": "Charcoal Wash Jeans",
+      "category": "Trousers",
+      "color": "Charcoal",
+      "summary": "Back of charcoal-wash jeans with a plain leather patch at the waistband.",
+      "details": ["back view", "faded charcoal wash", "leather waistband patch"],
+      "tags": ["charcoal", "jeans", "faded"],
+      "kind": "jeans"
+    },
+    {
+      "file": "IMG_2543.JPG",
+      "name": "Black Slim Jeans",
+      "category": "Trousers",
+      "color": "Black",
+      "summary": "Black slim jeans with a clean five-pocket front and an A|X label at the waistband.",
+      "details": ["slim leg", "five-pocket cut", "A|X waistband label"],
+      "tags": ["black", "jeans", "slim"],
+      "kind": "jeans"
+    },
+    {
+      "file": "IMG_2549.JPG",
+      "name": "Khaki Chino Trousers",
+      "category": "Trousers",
+      "color": "Khaki",
+      "summary": "Khaki chinos with a flat front, slant pockets, and a single button close.",
+      "details": ["flat front", "slant side pockets", "button closure"],
+      "tags": ["khaki", "chinos", "tailored"],
+      "kind": "trousers"
+    }
+  ]
+}

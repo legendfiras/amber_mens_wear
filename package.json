@@ -1,0 +1,28 @@
+{
+  "name": "amber-mens-wear",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "check": "tsc --noEmit",
+    "types": "wrangler types",
+    "deploy": "npm run build && wrangler deploy",
+    "seed": "node scripts/seed.mjs --local",
+    "seed:remote": "node scripts/seed.mjs --remote"
+  },
+  "dependencies": {
+    "hono": "^4.10.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.15.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6",
+    "wrangler": "4.169.1"
+  }
+}

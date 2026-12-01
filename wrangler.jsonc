@@ -1,0 +1,40 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Amber Men's Wear. Bindings target the ambermenswear866 account, not any other Wrangler login.
+  "name": "amber-mens-wear",
+  "account_id": "b5fef3bd61416b633f6a9fd1f65b2c00",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2026-11-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "amber-mens-wear",
+      "database_id": "8a38ad7d-dc9c-450e-b8b5-1d671533f3ee",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "amber-mens-wear"
+    }
+  ]
+}

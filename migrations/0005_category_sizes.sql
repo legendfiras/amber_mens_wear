@@ -1,0 +1,1 @@
+ALTER TABLE categories ADD COLUMN sizes TEXT NOT NULL DEFAULT '';

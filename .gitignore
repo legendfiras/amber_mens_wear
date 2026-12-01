@@ -1,0 +1,23 @@
+node_modules
+dist
+.wrangler
+.wrangler-home
+.dev.vars
+worker-configuration.d.ts
+seed/catalog.sql
+*.log
+.DS_Store
+
+# Images live in R2 / are kept out of the repo
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+*.svg
+*.ico
+brand/
+
+# Local Claude preview config
+.claude/

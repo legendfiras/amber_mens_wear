@@ -1,0 +1,462 @@
+{
+  "products": [
+    {
+      "name": "Badge Crewneck",
+      "category": "Sweatshirts",
+      "summary": "Crewneck sweatshirt with a small chest badge, ribbed cuffs, and a ribbed hem.",
+      "details": "The same cut in sand, black, and charcoal.",
+      "tags": ["crewneck", "casual"],
+      "colors": [
+        { "name": "Sand", "files": ["1.1.JPG"] },
+        { "name": "Black", "files": ["1.2.JPG"] },
+        { "name": "Charcoal", "files": ["1.3.JPG"] }
+      ]
+    },
+    {
+      "name": "Fine Turtleneck",
+      "category": "Knitwear",
+      "summary": "Fine-gauge turtleneck with a close neck and a plain body.",
+      "details": "The same knit in ivory and black.",
+      "tags": ["turtleneck", "knit"],
+      "colors": [
+        { "name": "Ivory", "files": ["2.1.JPG"] },
+        { "name": "Black", "files": ["2.2.JPG"] }
+      ]
+    },
+    {
+      "name": "Panel Turtleneck",
+      "category": "Knitwear",
+      "summary": "Turtleneck with textured shoulder panels and a ribbed hem.",
+      "details": "The same panel knit in cream, navy, grey, and wine.",
+      "tags": ["turtleneck", "knit"],
+      "colors": [
+        { "name": "Cream", "files": ["2.3.JPG"] },
+        { "name": "Navy", "files": ["2.4.JPG"] },
+        { "name": "Grey", "files": ["2.5.JPG"] },
+        { "name": "Wine", "files": ["2.6.JPG"] }
+      ]
+    },
+    {
+      "name": "Textured Crewneck",
+      "category": "Knitwear",
+      "summary": "Mock-neck crew with a honeycomb texture and a ribbed hem.",
+      "details": "The same knit in ivory and taupe.",
+      "tags": ["crewneck", "knit"],
+      "colors": [
+        { "name": "Ivory", "files": ["3.1.JPG"] },
+        { "name": "Taupe", "files": ["3.2.JPG"] }
+      ]
+    },
+    {
+      "name": "Basketweave Crewneck",
+      "category": "Knitwear",
+      "summary": "Ivory basketweave crewneck with a plain neck and a ribbed hem.",
+      "details": "One colour.",
+      "tags": ["ivory", "crewneck", "knit"],
+      "colors": [
+        { "name": "Ivory", "files": ["3.3.JPG"] }
+      ]
+    },
+    {
+      "name": "Cable Quarter-Zip",
+      "category": "Knitwear",
+      "summary": "Cable-knit quarter-zip with a tall collar and a ribbed hem.",
+      "details": "The same knit in navy and camel.",
+      "tags": ["quarter-zip", "knit"],
+      "colors": [
+        { "name": "Navy", "files": ["4.1.JPG"] },
+        { "name": "Camel", "files": ["4.2.JPG"] }
+      ]
+    },
+    {
+      "name": "Long-Sleeve Polo",
+      "category": "Polos",
+      "summary": "Long-sleeve polo with a soft collar and a small chest mark.",
+      "details": "The same polo in sand and white.",
+      "tags": ["polo", "long-sleeve"],
+      "colors": [
+        { "name": "Sand", "files": ["5.1.JPG"] },
+        { "name": "White", "files": ["5.2.JPG"] }
+      ]
+    },
+    {
+      "name": "Pocket Tee",
+      "category": "Shirts",
+      "summary": "Long-sleeve tee with a deep point pocket and a ribbed cuff.",
+      "details": "The same tee in stone, sage, and sand.",
+      "tags": ["tee", "pocket"],
+      "colors": [
+        { "name": "Stone", "files": ["6.1.JPG"] },
+        { "name": "Sage", "files": ["6.2.JPG"] },
+        { "name": "Sand", "files": ["6.3.JPG"] }
+      ]
+    },
+    {
+      "name": "Patch Crewneck",
+      "category": "Sweatshirts",
+      "summary": "Crewneck sweatshirt with a graphic chest patch and ribbed trims.",
+      "details": "The same sweatshirt in ivory and black.",
+      "tags": ["crewneck", "graphic"],
+      "colors": [
+        { "name": "Ivory", "files": ["7.1.JPG"] },
+        { "name": "Black", "files": ["7.2.JPG"] }
+      ]
+    },
+    {
+      "name": "Plain Long Sleeve",
+      "category": "Shirts",
+      "summary": "Plain long-sleeve tee with a crew neck and side slits.",
+      "details": "The same tee in ivory and black.",
+      "tags": ["tee", "long-sleeve"],
+      "colors": [
+        { "name": "Ivory", "files": ["8.1.JPG"] },
+        { "name": "Black", "files": ["8.2.jpg"] }
+      ]
+    },
+    {
+      "name": "Rust Diamond Crewneck",
+      "category": "Knitwear",
+      "summary": "Rust diamond-knit crew with raglan sleeves and a small chest badge.",
+      "details": "One colour.",
+      "tags": ["rust", "crewneck", "knit"],
+      "colors": [
+        { "name": "Rust", "files": ["8.3.JPG"] }
+      ]
+    },
+    {
+      "name": "Ivory Diamond Crewneck",
+      "category": "Knitwear",
+      "summary": "Ivory diamond-knit crew with a plain neck and a ribbed hem.",
+      "details": "One colour.",
+      "tags": ["ivory", "crewneck", "knit"],
+      "colors": [
+        { "name": "Ivory", "files": ["8.4.JPG"] }
+      ]
+    },
+    {
+      "name": "Flame Crewneck",
+      "category": "Sweatshirts",
+      "summary": "Crewneck sweatshirt with a flame graphic and ribbed trims.",
+      "details": "The same print in olive and ivory.",
+      "tags": ["crewneck", "graphic"],
+      "colors": [
+        { "name": "Olive", "files": ["9.1.JPG"] },
+        { "name": "Ivory", "files": ["9.2.JPG"] }
+      ]
+    },
+    {
+      "name": "Band Collar Henley",
+      "category": "Shirts",
+      "summary": "Waffle henley with a band collar and a short button placket.",
+      "details": "The same shirt in white, wine, and camel.",
+      "tags": ["henley", "waffle"],
+      "colors": [
+        { "name": "White", "files": ["10.1.JPG"] },
+        { "name": "Wine", "files": ["10.2.JPG"] },
+        { "name": "Camel", "files": ["10.3.JPG"] }
+      ]
+    },
+    {
+      "name": "Light Blue Jeans",
+      "category": "Trousers",
+      "summary": "Light blue jeans with a five-pocket cut and a coin pocket.",
+      "details": "The second photo is the back.",
+      "tags": ["jeans", "light blue"],
+      "colors": [
+        { "name": "Light blue", "files": ["11.1.JPG", "11.2.JPG"] }
+      ]
+    },
+    {
+      "name": "Indigo Jeans",
+      "category": "Trousers",
+      "summary": "Indigo jeans with a button fly and a five-pocket cut.",
+      "details": "The second photo is the back.",
+      "tags": ["jeans", "indigo"],
+      "colors": [
+        { "name": "Indigo", "files": ["12.1.JPG", "12.2.JPG"] }
+      ]
+    },
+    {
+      "name": "Charcoal Jeans",
+      "category": "Trousers",
+      "summary": "Charcoal jeans with a faded wash and a five-pocket cut.",
+      "details": "The second photo is the back.",
+      "tags": ["jeans", "charcoal"],
+      "colors": [
+        { "name": "Charcoal", "files": ["13.1.JPG", "13.2.JPG"] }
+      ]
+    },
+    {
+      "name": "Mid Blue Jeans",
+      "category": "Trousers",
+      "summary": "Mid-blue jeans with copper rivets and a classic five-pocket cut.",
+      "details": "One wash.",
+      "tags": ["blue", "jeans"],
+      "colors": [
+        { "name": "Blue", "files": ["IMG_2535.JPG"] }
+      ]
+    },
+    {
+      "name": "Black Jeans",
+      "category": "Trousers",
+      "summary": "Black jeans with a straight leg and a five-pocket cut.",
+      "details": "One wash.",
+      "tags": ["black", "jeans"],
+      "colors": [
+        { "name": "Black", "files": ["IMG_2536.JPG"] }
+      ]
+    },
+    {
+      "name": "Slim Black Jeans",
+      "category": "Trousers",
+      "summary": "Slim black jeans with a dark wash and a clean waistband.",
+      "details": "One wash.",
+      "tags": ["black", "jeans", "slim"],
+      "colors": [
+        { "name": "Black", "files": ["IMG_2543.JPG"] }
+      ]
+    },
+    {
+      "name": "Chinos",
+      "category": "Trousers",
+      "summary": "Flat-front chinos with slant pockets and a single button close.",
+      "details": "The same chino in black and sand.",
+      "tags": ["chinos", "tailored"],
+      "colors": [
+        { "name": "Black", "files": ["58859612-2ba3-9e6a-37e8-fdc72fa5e7fa.jpg"] },
+        { "name": "Sand", "files": ["IMG_2549.JPG"] }
+      ]
+    },
+    {
+      "name": "Shearling Jacket",
+      "category": "Outerwear",
+      "summary": "Sand aviator jacket with a shearling collar and a zip front.",
+      "details": "One colour.",
+      "tags": ["sand", "jacket"],
+      "colors": [
+        { "name": "Sand", "files": ["IMG_2498.JPG"] }
+      ]
+    },
+    {
+      "name": "Quilted Field Jacket",
+      "category": "Outerwear",
+      "summary": "Olive quilted field jacket with a shirt collar and flap pockets.",
+      "details": "One colour.",
+      "tags": ["olive", "jacket", "quilted"],
+      "colors": [
+        { "name": "Olive", "files": ["IMG_2499.JPG"] }
+      ]
+    },
+    {
+      "name": "Quilted Collar Jacket",
+      "category": "Outerwear",
+      "summary": "Charcoal quilted jacket with a stand collar and a zip chest pocket.",
+      "details": "One colour.",
+      "tags": ["charcoal", "jacket", "quilted"],
+      "colors": [
+        { "name": "Charcoal", "files": ["IMG_2500.JPG"] }
+      ]
+    },
+    {
+      "name": "Quilted Bomber",
+      "category": "Outerwear",
+      "summary": "Black hybrid bomber with a ribbed collar and quilted panels.",
+      "details": "One colour.",
+      "tags": ["black", "jacket", "bomber"],
+      "colors": [
+        { "name": "Black", "files": ["IMG_2501.JPG"] }
+      ]
+    },
+    {
+      "name": "Field Parka",
+      "category": "Outerwear",
+      "summary": "Camel parka with a fur-trimmed hood and a long line.",
+      "details": "One colour.",
+      "tags": ["camel", "jacket", "parka"],
+      "colors": [
+        { "name": "Camel", "files": ["IMG_2504.JPG"] }
+      ]
+    },
+    {
+      "name": "Lilac Long Sleeve",
+      "category": "Shirts",
+      "summary": "Lilac long-sleeve shirt with a chest print and a soft collar.",
+      "details": "One colour.",
+      "tags": ["lilac", "long-sleeve"],
+      "colors": [
+        { "name": "Lilac", "files": ["IMG_2520.JPG"] }
+      ]
+    },
+    {
+      "name": "Floral Pocket Tee",
+      "category": "Shirts",
+      "summary": "Black long-sleeve thermal with a floral chest pocket.",
+      "details": "One colour.",
+      "tags": ["black", "tee", "pocket"],
+      "colors": [
+        { "name": "Black", "files": ["IMG_2521.JPG"] }
+      ]
+    },
+    {
+      "name": "Beach Crewneck",
+      "category": "Sweatshirts",
+      "summary": "Olive graphic crewneck. The second photo is the back.",
+      "details": "One colour.",
+      "tags": ["olive", "crewneck", "graphic"],
+      "colors": [
+        { "name": "Olive", "files": ["IMG_2524.JPG", "IMG_2525.JPG"] }
+      ]
+    },
+    {
+      "name": "Letter Crewneck",
+      "category": "Sweatshirts",
+      "summary": "Sage graphic crewneck. The second photo is the back.",
+      "details": "One colour.",
+      "tags": ["sage", "crewneck", "graphic"],
+      "colors": [
+        { "name": "Sage", "files": ["IMG_2528.JPG", "IMG_2527.JPG"] }
+      ]
+    },
+    {
+      "name": "Tile Crewneck",
+      "category": "Sweatshirts",
+      "summary": "Crewneck with a horizontal tile band and a cable stripe.",
+      "details": "The same cut in navy, white, and camel.",
+      "tags": ["crewneck", "casual"],
+      "colors": [
+        { "name": "Navy", "files": ["new/1.1.jpeg"] },
+        { "name": "White", "files": ["new/1.2.jpeg"] },
+        { "name": "Camel", "files": ["new/1.3.jpeg"] }
+      ]
+    },
+    {
+      "name": "Diagonal Zip Crewneck",
+      "category": "Sweatshirts",
+      "summary": "Crewneck with a diagonal zip pocket and a patterned shoulder.",
+      "details": "The same cut in black, ice blue, camel, and white.",
+      "tags": ["crewneck", "casual"],
+      "colors": [
+        { "name": "Black", "files": ["new/2.1.jpeg"] },
+        { "name": "Ice blue", "files": ["new/2.2.jpeg"] },
+        { "name": "Camel", "files": ["new/2.3.jpeg"] },
+        { "name": "White", "files": ["new/2.4.jpeg"] }
+      ]
+    },
+    {
+      "name": "Cream Jeans",
+      "category": "Trousers",
+      "summary": "Straight cream jeans with a button fly.",
+      "details": "One colour.",
+      "tags": ["jeans", "cream"],
+      "colors": [
+        { "name": "Cream", "files": ["new/2e10a419-8b2a-a403-5e57-8423ecdf176d.jpg.jpeg"] }
+      ]
+    },
+    {
+      "name": "Chenille Crewneck",
+      "category": "Knitwear",
+      "summary": "Mottled chenille crewneck with a ribbed hem.",
+      "details": "The same knit in charcoal and rust.",
+      "tags": ["crewneck", "knit"],
+      "colors": [
+        { "name": "Charcoal", "files": ["new/3.1.jpeg"] },
+        { "name": "Rust", "files": ["new/3.2.jpeg"] }
+      ]
+    },
+    {
+      "name": "Ribbed Crewneck",
+      "category": "Knitwear",
+      "summary": "Fine ribbed crewneck with a ribbed hem.",
+      "details": "The same knit in camel, rust, and mauve.",
+      "tags": ["crewneck", "knit"],
+      "colors": [
+        { "name": "Camel", "files": ["new/3.3.jpeg"] },
+        { "name": "Rust", "files": ["new/3.4.jpeg"] },
+        { "name": "Mauve", "files": ["new/3.5.jpeg"] }
+      ]
+    },
+    {
+      "name": "Stand Collar Quarter-Zip",
+      "category": "Sweatshirts",
+      "summary": "Quarter-zip sweatshirt with a stand collar and a small chest tree.",
+      "details": "The same cut in taupe and olive.",
+      "tags": ["quarter-zip", "casual"],
+      "colors": [
+        { "name": "Taupe", "files": ["new/4.1.jpeg"] },
+        { "name": "Olive", "files": ["new/4.2.jpeg"] }
+      ]
+    },
+    {
+      "name": "Stripe Crewneck",
+      "category": "Sweatshirts",
+      "summary": "Crewneck with a striped chest band.",
+      "details": "The same stripe in blue and olive.",
+      "tags": ["crewneck", "casual"],
+      "colors": [
+        { "name": "Blue", "files": ["new/5.1.jpeg"] },
+        { "name": "Olive", "files": ["new/5.2.jpeg"] }
+      ]
+    },
+    {
+      "name": "Hooded Jacket",
+      "category": "Outerwear",
+      "summary": "Navy hooded jacket with a zip front.",
+      "details": "One colour.",
+      "tags": ["jacket", "navy"],
+      "colors": [
+        { "name": "Navy", "files": ["new/e01b90e6-1b12-7ccd-5a4f-2f26d303a6d1.jpg.jpeg"] }
+      ]
+    },
+    {
+      "name": "Grey Quarter-Zip",
+      "category": "Sweatshirts",
+      "summary": "Grey quarter-zip with a red collar lining.",
+      "details": "One colour.",
+      "tags": ["quarter-zip", "grey"],
+      "colors": [
+        { "name": "Grey", "files": ["new/IMG_2659.JPG.jpeg"] }
+      ]
+    },
+    {
+      "name": "Camel Quarter-Zip",
+      "category": "Sweatshirts",
+      "summary": "Camel quarter-zip with a navy lining and a small chest shield.",
+      "details": "One colour.",
+      "tags": ["quarter-zip", "camel"],
+      "colors": [
+        { "name": "Camel", "files": ["new/IMG_2660.JPG.jpeg"] }
+      ]
+    },
+    {
+      "name": "Printed Long Sleeve",
+      "category": "Shirts",
+      "summary": "Lilac long sleeve with a printed chest.",
+      "details": "One colour.",
+      "tags": ["lilac", "long-sleeve"],
+      "colors": [
+        { "name": "Lilac", "files": ["new/IMG_2671.JPG.jpeg"] }
+      ]
+    },
+    {
+      "name": "Textured Raglan",
+      "category": "Shirts",
+      "summary": "Textured raglan long sleeve with a plain neck.",
+      "details": "The same shirt in ice blue and sand.",
+      "tags": ["long-sleeve", "raglan"],
+      "colors": [
+        { "name": "Ice blue", "files": ["new/IMG_2672.JPG.jpeg"] },
+        { "name": "Sand", "files": ["new/IMG_2673.JPG.jpeg"] }
+      ]
+    },
+    {
+      "name": "Olive Chenille Crewneck",
+      "category": "Knitwear",
+      "summary": "Olive chenille crewneck with a ribbed hem.",
+      "details": "One colour.",
+      "tags": ["olive", "crewneck", "knit"],
+      "colors": [
+        { "name": "Olive", "files": ["new/IMG_2684.JPG.jpeg"] }
+      ]
+    }
+  ]
+}
