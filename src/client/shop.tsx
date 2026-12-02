@@ -107,6 +107,26 @@ function colourFromUrl(product: Product) {
   return colors.find((color) => color.toLowerCase() === wanted) || colors[0] || "";
 }
 
+// One listing card per colour: a piece photographed in sand and black shows on the rail twice,
+// each card opening the piece in its own colour. `prefer` (a search or a colour tag) narrows a
+// piece to the colours it names, so searching "sand" shows only the sand cards.
+type Entry = { product: Product; color: string };
+
+function entriesFor(products: Product[], prefer = ""): Entry[] {
+  const words = prefer.trim().toLowerCase();
+  return products.flatMap((product) => {
+    const colors = productColors(product);
+    if (colors.length < 2) return [{ product, color: colors[0] || "" }];
+    const named = words
+      ? colors.filter((color) => {
+        const name = color.toLowerCase();
+        return words === name || words.split(/\s+/).includes(name) || (words.length > 2 && name.includes(words));
+      })
+      : [];
+    return (named.length ? named : colors).map((color) => ({ product, color }));
+  });
+}
+
 function shotsFor(product: Product, color: string) {
   const matched = product.images.filter((image) => image.color.toLowerCase() === color.toLowerCase());
   return matched.length ? matched : product.images;
@@ -403,7 +423,7 @@ function Home({ products, categories, page }: { products: Product[]; categories:
           </div>
         </div>
         <Paged
-          products={rest}
+          entries={entriesFor(rest)}
           page={page}
           onPage={(next) => go(next <= 1 ? "/" : `/?page=${next}`, { scroll: false })}
           empty="Everything on the rail is in the sale."
@@ -445,12 +465,13 @@ function Catalog({ data, filters, city }: { data: StorePayload; filters: Filters
           <p className="lede">{intro}</p>
         </div>
       </div>
-      <Paged products={filtered} page={filters.page} onPage={onPage} empty="Nothing matches that search." />
+      <Paged entries={entriesFor(filtered, filters.q.trim() || tag?.name || "")} page={filters.page} onPage={onPage} empty="Nothing matches that search." />
     </section>
   );
 }
 
-function Sale({ products, search }: { products: Product[]; search?: ReactNode }) {
+function Sale({ products: pieces, search }: { products: Product[]; search?: ReactNode }) {
+  const products = entriesFor(pieces);
   const [page, setPage] = useState(1);
   const pages = Math.max(1, Math.ceil(products.length / PAGE_SIZE));
   const safe = Math.min(Math.max(1, page), pages);
@@ -485,7 +506,7 @@ function Sale({ products, search }: { products: Product[]; search?: ReactNode })
         <>
           <p className="quiet page-count">{rangeLabel(products.length, safe)}</p>
           <div className="rail" id="sale-rail">
-            {slice.map((product) => <Card key={product.id} product={product} />)}
+            {slice.map((entry) => <Card key={`${entry.product.id}:${entry.color}`} entry={entry} />)}
           </div>
         </>
       )}
@@ -542,12 +563,12 @@ function CategoryCard({
 }
 
 function Paged({
-  products,
+  entries: products,
   page,
   onPage,
   empty,
 }: {
-  products: Product[];
+  entries: Entry[];
   page: number;
   onPage: (page: number) => void;
   empty: string;
@@ -572,7 +593,7 @@ function Paged({
     <>
       <p className="quiet page-count" aria-live="polite">{rangeLabel(products.length, safe)}</p>
       <div className="page-items" ref={items}>
-        <Grid products={slice} />
+        <Grid entries={slice} />
       </div>
       {pages > 1 && (
         <nav className="pager" aria-label="Pages">
@@ -585,13 +606,14 @@ function Paged({
   );
 }
 
-function Grid({ products }: { products: Product[] }) {
-  return <div className="grid">{products.map((product) => <Card key={product.id} product={product} />)}</div>;
+function Grid({ entries }: { entries: Entry[] }) {
+  return <div className="grid">{entries.map((entry) => <Card key={`${entry.product.id}:${entry.color}`} entry={entry} />)}</div>;
 }
 
-function Card({ product }: { product: Product }) {
+function Card({ entry }: { entry: Entry }) {
+  const { product } = entry;
   const colors = productColors(product);
-  const [shown, setShown] = useState("");
+  const [shown, setShown] = useState(colors.length > 1 ? entry.color : "");
   const photo = shown ? shotsFor(product, shown)[0] : product.images[0];
   const marked = product.compareAtCents != null && product.compareAtCents > product.priceCents;
   const href = shown ? `/p/${product.slug}?colour=${encodeURIComponent(shown)}` : `/p/${product.slug}`;
@@ -650,6 +672,7 @@ function suggestionsFor(product: Product, products: Product[]): Product[] {
 
 function ProductView({ product, products, settings, onCart }: { product: Product; products: Product[]; settings: StorePayload["settings"]; onCart: () => void }) {
   const { add } = useCart();
+  const { go } = useRouter();
   const sizes = productSizes(product);
   const colors = productColors(product);
   const [photo, setPhoto] = useState(0);
@@ -747,6 +770,8 @@ function ProductView({ product, products, settings, onCart }: { product: Product
                     onClick={() => {
                       setColor(option);
                       setPhoto(0);
+                      // Keep the address on the colour in view, so a shared or reloaded link opens it.
+                      go(`/p/${product.slug}?colour=${encodeURIComponent(option)}`, { replace: true, scroll: false });
                     }}
                   >
                     {shot && <img src={mediaUrl(shot.key)} alt="" />}
@@ -821,7 +846,7 @@ function ProductView({ product, products, settings, onCart }: { product: Product
             <h2>More from this category</h2>
           </div>
         </div>
-        <Grid products={suggested} />
+        <Grid entries={entriesFor(suggested).slice(0, 8)} />
       </section>
     )}
     </>
