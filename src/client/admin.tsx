@@ -209,7 +209,8 @@ function PieceForm({ desk, product, onSaved, onReload }: { desk: DeskPayload; pr
       sortOrder: Number(form.get("sortOrder") || 0),
       categoryId: String(form.get("categoryId") || ""),
       tagIds: tags,
-      images: (product?.images || []).map((image) => ({ id: image.id, alt: image.alt })),
+      // Send each photo's colour back too: the server rewrites color_name on save, and leaving it out wiped the variations.
+      images: (product?.images || []).map((image) => ({ id: image.id, alt: image.alt, color: image.color })),
     };
     try {
       const saved = product
